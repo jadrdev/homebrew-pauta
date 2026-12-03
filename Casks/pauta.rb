@@ -1,6 +1,6 @@
 cask "pauta" do
-  version "1.0.4"
-  sha256 "bf681ace7de028f8d1415cac05fec8ea43cc23600495f17e36eb5998b5452a7b"
+  version "1.0.6"
+  sha256 "0215e55f9e992e5626e10c8f7fd79075410ff4ad0436606d626618a1c2620620"
 
   url "https://github.com/jadrdev/pauta/releases/download/v#{version}/Pauta-#{version}.dmg"
   name "Pauta"
